@@ -4,11 +4,11 @@ Route: free
 |---|---|---|
 | 1. The two AI apps | Passed (I checked Claude's answer against customers.csv myself) | Nothing extra needed |
 | 2. Files, folders and zip files | Passed | Nothing extra needed |
-| 3. Keeping your work with GitHub Desktop | Not done yet (I will do it after I commit, tag and push) | Not filled in yet |
+| 3. Keeping your work with GitHub Desktop | Passed (commit and tag step-00-done are on my fork's GitHub page) | Nothing extra needed |
 | 4. Reading Markdown | Passed | Nothing extra needed |
 | 5. Spreadsheets | Passed | Nothing extra needed |
 | 6. Keeping data safe | Passed | Nothing extra needed |
-| 7. Working in a Claude project | Free route: web project, no folder or GitHub connection | Not filled in yet |
+| 7. Working in a Claude project | Free route: web project, no folder or GitHub connection | Nothing extra needed |
 
 ## Reflection
 
